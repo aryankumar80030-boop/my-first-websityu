@@ -7,35 +7,37 @@
   <style>
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { margin: 0; background: #e8eaed; display: flex; justify-content: center; min-height: 100vh; color: #1a1c1e; }
-    .screen { width: 100%; max-width: 420px; background: #f8f9fb; display: flex; flex-direction: column; align-items: center; position: relative; min-height: 100vh; padding-bottom: 44px; }
+    .screen { width: 100%; max-width: 420px; background: #f8f9fb; display: flex; flex-direction: column; align-items: center; position: relative; min-height: 100vh; padding-bottom: 44px; overflow-x: hidden; }
 
     .top-banner {
       width: 100%;
-      background: linear-gradient(180deg, #0b0c0e 0%, #15171b 78%, #f8f9fb 78%, #f8f9fb 100%);
-      padding: 16px 20px 8px;
+      height: 225px;
+      background: radial-gradient(circle at 50% 42%, #1b1d21 0%, #0d0e10 85%);
+      border-bottom-left-radius: 26px;
       display: flex;
-      flex-direction: column;
       align-items: center;
+      justify-content: center;
       position: relative;
       overflow: hidden;
+      margin-bottom: 14px;
     }
     .top-banner::after {
       content: "";
       position: absolute;
-      right: -36px;
-      bottom: 24px;
-      width: 120px;
-      height: 22px;
-      background: #e6e8ec;
+      right: -28px;
+      bottom: -34px;
+      width: 155px;
+      height: 66px;
+      background: #f8f9fb;
+      border-top-left-radius: 32px;
       transform: rotate(-24deg);
+      box-shadow: 0 -10px 0 0 #e3e5e9;
       pointer-events: none;
+      z-index: 2;
     }
     .logo-frame {
-      width: 146px;
-      height: 146px;
-      border-radius: 0;
-      background: #101215;
-      overflow: hidden;
+      width: 162px;
+      height: 162px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -44,11 +46,12 @@
     .logo-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
+      mix-blend-mode: lighten;
     }
 
-    .form-area { width: 100%; padding: 14px 20px 0; }
+    .form-area { width: 100%; padding: 6px 20px 0; }
     .field-box {
       width: 100%;
       height: 54px;
